@@ -3,6 +3,8 @@ description: >-
   A weekly seminar on how frontier LLMs and VLMs are designed, trained, and
   served, and how they are used in vision, graphics, robotics, and code.
 group: Cornell Graphics & Vision Group
+organizer: Guangzhao He
+organizer_url: https://www.guangzhaohe.com
 contact: gh466@cornell.edu
 repo: https://github.com/guangzhaohe/Cornell-Frontier-Fundamentals
 

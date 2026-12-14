@@ -2,7 +2,7 @@
 
 # Frontier Fundamentals
 
-A weekly seminar of the Cornell Graphics & Vision Group, open to everyone. Each week, one person **teaches one topic** about how frontier LLMs and VLMs are designed, trained, and served, and how they are used in vision, graphics, robotics, and code.
+A weekly seminar at the Cornell Graphics & Vision Group, hosted by [Guangzhao He](https://www.guangzhaohe.com) and open to everyone. Each week, one person **teaches one topic** about how frontier LLMs and VLMs are designed, trained, and served, and how they are used in vision, graphics, robotics, and code.
 
 **Website: [guangzhaohe.github.io/Cornell-Frontier-Fundamentals](https://guangzhaohe.github.io/Cornell-Frontier-Fundamentals/)**
 
