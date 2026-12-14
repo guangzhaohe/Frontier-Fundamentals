@@ -2,7 +2,8 @@ title: Frontier Fundamentals
 description: >-
   A weekly seminar on how frontier LLMs and VLMs are designed, trained, and
   served, and how they are used in vision, graphics, robotics, and code.
-host: Cornell Graphics & Vision Group
+group: Cornell Graphics & Vision Group
+contact: gh466@cornell.edu
 repo: https://github.com/guangzhaohe/Cornell-Frontier-Fundamentals
 
 # Shown on the home page only when filled in.

@@ -4,13 +4,28 @@ title: Frontier Fundamentals
 <section class="hero">
   <h1>{{ site.title }}</h1>
   <p class="lede">{{ site.description }}</p>
-  <p class="lede">
-    Each week, one member teaches a single topic in depth, such as positional encoding, attention variants, or RL for reasoning,
-    covering how it works and how today's open models use it.
-  </p>
   {% if site.meeting_time != "" or site.meeting_place != "" %}
   <p class="when">{% if site.meeting_time != "" %}<strong>{{ site.meeting_time }}</strong>{% endif %}{% if site.meeting_time != "" and site.meeting_place != "" %} · {% endif %}{{ site.meeting_place }}</p>
   {% endif %}
+</section>
+
+<section id="about">
+  <h2>About</h2>
+  <p>
+    Frontier Fundamentals is a weekly seminar hosted by the {{ site.group }} and open to everyone.
+    Its goal is to help researchers from vision, graphics, robotics, and other fields get up to speed on how today's
+    frontier language and vision-language models are actually built.
+  </p>
+  <p>
+    Each week, one member <strong>teaches a single topic in depth</strong>. Topics range from architecture choices such as
+    positional encoding or attention variants, to training techniques such as RL for reasoning, to inference methods
+    and applications. Talks are teaching sessions, not paper presentations: the speaker explains how and why
+    the technique works and what current models do in practice.
+  </p>
+  <p>
+    Because the internals of closed models are not public, we learn from what is: open-weight models,
+    their technical reports and code, and open-source training and inference frameworks.
+  </p>
 </section>
 
 {% if site.posts.size > 0 %}
@@ -24,21 +39,21 @@ title: Frontier Fundamentals
 </section>
 {% endif %}
 
-<section id="talks">
+<section id="schedule">
+  <h2>Schedule</h2>
   {% assign talks = site.data.talks | sort: "date" %}
   {% if talks.size > 0 %}
   <div id="upcoming-wrap">
-    <h2>Upcoming</h2>
+    <h3 class="sub">Upcoming</h3>
     <ul class="talks" id="upcoming">
       {% for t in talks %}{% include talk.html t=t %}{% endfor %}
     </ul>
   </div>
   <div id="past-wrap" hidden>
-    <h2>Past talks</h2>
+    <h3 class="sub">Past talks</h3>
     <ul class="talks" id="past"></ul>
   </div>
   {% else %}
-  <h2>Talks</h2>
   <p class="empty">The first talk will be announced here soon.</p>
   {% endif %}
 </section>
@@ -46,11 +61,9 @@ title: Frontier Fundamentals
 <section id="present">
   <h2>Present a topic</h2>
   <p>
-    Anyone can take a slot. Pick a topic you want to teach, whether it's an architecture choice, a training technique,
-    an inference trick, or an application, and
-    <a href="{{ site.repo }}/issues/new?template=present.yml">sign up for a week</a>.
-    Talks are teaching sessions, not paper presentations: explain how and why the technique works,
-    and show what open models actually do.
+    Anyone is welcome to take a week. If there is a topic you would like to teach, email
+    <a href="mailto:{{ site.contact }}?subject=Frontier%20Fundamentals%3A%20presenting">{{ site.contact }}</a>
+    with the topic, a few sentences on what people will learn, and the weeks that work for you.
   </p>
 </section>
 

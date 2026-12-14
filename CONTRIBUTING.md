@@ -2,7 +2,7 @@
 
 ## Adding your talk
 
-1. [Sign up](https://github.com/guangzhaohe/Cornell-Frontier-Fundamentals/issues/new?template=present.yml) for a week.
+1. Email [gh466@cornell.edu](mailto:gh466@cornell.edu) to get a week.
 2. Append your talk to [`_data/talks.yml`](_data/talks.yml):
    ```yaml
    - date: 2027-01-27
