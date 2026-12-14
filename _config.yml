@@ -8,7 +8,7 @@ contact: gh466@cornell.edu
 repo: https://github.com/guangzhaohe/Frontier-Fundamentals
 
 # Shown on the home page only when filled in.
-meeting_time: "Saturdays"       # add the time once fixed, e.g. "Saturdays, 2:00 to 3:30 pm"
+meeting_time: ""     # shown under the title once set, e.g. "Saturdays, 2:00 to 3:30 pm"
 meeting_place: ""    # e.g. Gates Hall 122
 
 url: "https://guangzhaohe.github.io"
