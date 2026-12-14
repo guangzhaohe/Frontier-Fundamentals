@@ -22,6 +22,185 @@
   - name: The Illustrated Transformer
     by: Jay Alammar
     url: https://jalammar.github.io/illustrated-transformer/
+- area: Open model reports
+  topics: Technical reports from open-weight model releases, especially those that describe their training recipes in detail. Newest first within each family.
+  reports:
+  - family: DeepSeek
+    name: 'DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence'
+    by: DeepSeek-AI, 2026
+    url: https://arxiv.org/abs/2606.19348
+  - family: DeepSeek
+    name: 'DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models'
+    by: DeepSeek-AI, 2025
+    url: https://arxiv.org/abs/2512.02556
+  - family: DeepSeek
+    name: 'DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning'
+    by: DeepSeek-AI, 2025
+    url: https://arxiv.org/abs/2501.12948
+  - family: DeepSeek
+    name: DeepSeek-V3 Technical Report
+    by: DeepSeek-AI, 2024
+    url: https://arxiv.org/abs/2412.19437
+  - family: DeepSeek
+    name: 'DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model'
+    by: DeepSeek-AI, 2024
+    url: https://arxiv.org/abs/2405.04434
+  - family: DeepSeek
+    name: 'DeepSeek LLM: Scaling Open-Source Language Models with Longtermism'
+    by: DeepSeek-AI, 2024
+    url: https://arxiv.org/abs/2401.02954
+  - family: Qwen
+    name: Qwen3-Coder-Next Technical Report
+    by: Cao et al., 2026
+    url: https://arxiv.org/abs/2603.00729
+  - family: Qwen
+    name: Qwen3-VL Technical Report
+    by: Bai et al., 2025
+    url: https://arxiv.org/abs/2511.21631
+  - family: Qwen
+    name: Qwen3 Technical Report
+    by: Yang et al., 2025
+    url: https://arxiv.org/abs/2505.09388
+  - family: Qwen
+    name: Qwen2.5-VL Technical Report
+    by: Bai et al., 2025
+    url: https://arxiv.org/abs/2502.13923
+  - family: Qwen
+    name: Qwen2.5 Technical Report
+    by: Qwen Team, 2024
+    url: https://arxiv.org/abs/2412.15115
+  - family: Qwen
+    name: Qwen2 Technical Report
+    by: Yang et al., 2024
+    url: https://arxiv.org/abs/2407.10671
+  - family: Kimi (Moonshot AI)
+    name: 'Kimi K3: Open Frontier Intelligence'
+    by: Kimi Team, 2026
+    url: https://arxiv.org/abs/2607.24653
+  - family: Kimi (Moonshot AI)
+    name: 'Kimi K2.5: Visual Agentic Intelligence'
+    by: Kimi Team, 2026
+    url: https://arxiv.org/abs/2602.02276
+  - family: Kimi (Moonshot AI)
+    name: 'Kimi Linear: An Expressive, Efficient Attention Architecture'
+    by: Kimi Team, 2025
+    url: https://arxiv.org/abs/2510.26692
+  - family: Kimi (Moonshot AI)
+    name: 'Kimi K2: Open Agentic Intelligence'
+    by: Kimi Team, 2025
+    url: https://arxiv.org/abs/2507.20534
+  - family: Kimi (Moonshot AI)
+    name: Kimi-VL Technical Report
+    by: Kimi Team, 2025
+    url: https://arxiv.org/abs/2504.07491
+  - family: Kimi (Moonshot AI)
+    name: 'Kimi k1.5: Scaling Reinforcement Learning with LLMs'
+    by: Kimi Team, 2025
+    url: https://arxiv.org/abs/2501.12599
+  - family: GLM (Zhipu AI)
+    name: 'GLM-5: from Vibe Coding to Agentic Engineering'
+    by: GLM-5 Team, 2026
+    url: https://arxiv.org/abs/2602.15763
+  - family: GLM (Zhipu AI)
+    name: 'GLM-4.5: Agentic, Reasoning, and Coding (ARC) Foundation Models'
+    by: GLM-4.5 Team, 2025
+    url: https://arxiv.org/abs/2508.06471
+  - family: GLM (Zhipu AI)
+    name: 'GLM-4.5V and GLM-4.1V-Thinking: Versatile Multimodal Reasoning with Scalable RL'
+    by: GLM-V Team, 2025
+    url: https://arxiv.org/abs/2507.01006
+  - family: Inkling (Thinking Machines)
+    name: Inkling model card
+    by: Thinking Machines Lab, 2026
+    url: https://thinkingmachines.ai/model-card/inkling/
+  - family: Inkling (Thinking Machines)
+    name: Inkling weights on Hugging Face
+    by: Thinking Machines Lab, 2026
+    url: https://huggingface.co/thinkingmachines/inkling
+  - family: MiniMax
+    name: 'MiniMax-M1: Scaling Test-Time Compute Efficiently with Lightning Attention'
+    by: MiniMax, 2025
+    url: https://arxiv.org/abs/2506.13585
+  - family: MiniMax
+    name: 'MiniMax-01: Scaling Foundation Models with Lightning Attention'
+    by: MiniMax, 2025
+    url: https://arxiv.org/abs/2501.08313
+  - family: Xiaomi MiMo
+    name: 'MiMo: Unlocking the Reasoning Potential of Language Model, from Pretraining to Posttraining'
+    by: Xiaomi LLM-Core, 2025
+    url: https://arxiv.org/abs/2505.07608
+  - family: Llama (Meta)
+    name: The Llama 3 Herd of Models
+    by: Grattafiori et al., 2024
+    url: https://arxiv.org/abs/2407.21783
+  - family: Llama (Meta)
+    name: 'Llama 2: Open Foundation and Fine-Tuned Chat Models'
+    by: Touvron et al., 2023
+    url: https://arxiv.org/abs/2307.09288
+  - family: Gemma (Google)
+    name: Gemma 3 Technical Report
+    by: Gemma Team, 2025
+    url: https://arxiv.org/abs/2503.19786
+  - family: Gemma (Google)
+    name: 'Gemma 2: Improving Open Language Models at a Practical Size'
+    by: Gemma Team, 2024
+    url: https://arxiv.org/abs/2408.00118
+  - family: Mistral
+    name: Mixtral of Experts
+    by: Jiang et al., 2024
+    url: https://arxiv.org/abs/2401.04088
+  - family: Mistral
+    name: Mistral 7B
+    by: Jiang et al., 2023
+    url: https://arxiv.org/abs/2310.06825
+  - family: NVIDIA Nemotron
+    name: 'Nemotron-H: A Family of Accurate and Efficient Hybrid Mamba-Transformer Models'
+    by: NVIDIA, 2025
+    url: https://arxiv.org/abs/2504.03624
+  - family: NVIDIA Nemotron
+    name: Nemotron-4 340B Technical Report
+    by: NVIDIA, 2024
+    url: https://arxiv.org/abs/2406.11704
+  - family: InternVL
+    name: 'InternVL3: Exploring Advanced Training and Test-Time Recipes for Open-Source Multimodal Models'
+    by: Zhu et al., 2025
+    url: https://arxiv.org/abs/2504.10479
+  - family: Fully open (weights, data, and code)
+    name: 2 OLMo 2 Furious
+    by: Team OLMo, 2024
+    url: https://arxiv.org/abs/2501.00656
+  - family: Fully open (weights, data, and code)
+    name: 'OLMoE: Open Mixture-of-Experts Language Models'
+    by: Muennighoff et al., 2024
+    url: https://arxiv.org/abs/2409.02060
+  - family: Fully open (weights, data, and code)
+    name: 'OLMo: Accelerating the Science of Language Models'
+    by: Groeneveld et al., 2024
+    url: https://arxiv.org/abs/2402.00838
+  - family: Fully open (weights, data, and code)
+    name: 'Tulu 3: Pushing Frontiers in Open Language Model Post-Training'
+    by: Lambert et al., 2024
+    url: https://arxiv.org/abs/2411.15124
+  - family: Fully open (weights, data, and code)
+    name: 'SmolLM2: When Smol Goes Big, Data-Centric Training of a Small Language Model'
+    by: Ben Allal et al., 2025
+    url: https://arxiv.org/abs/2502.02737
+  - family: Fully open (weights, data, and code)
+    name: 'Molmo and PixMo: Open Weights and Open Data for State-of-the-Art VLMs'
+    by: Deitke et al., 2024
+    url: https://arxiv.org/abs/2409.17146
+  - family: Fully open (weights, data, and code)
+    name: 'MAP-Neo: Highly Capable and Transparent Bilingual Large Language Model Series'
+    by: Zhang et al., 2024
+    url: https://arxiv.org/abs/2405.19327
+  - family: Fully open (weights, data, and code)
+    name: 'LLM360: Towards Fully Transparent Open-Source LLMs'
+    by: Liu et al., 2023
+    url: https://arxiv.org/abs/2312.06550
+  - family: Fully open (weights, data, and code)
+    name: 'Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling'
+    by: Biderman et al., 2023
+    url: https://arxiv.org/abs/2304.01373
 - area: Architecture
   topics: Tokenization, positional encoding (RoPE) and long context, attention variants (MQA, GQA, MLA, sparse attention), Mixture of Experts, linear attention and state-space models (DeltaNet, Mamba, TTT)
   papers:

@@ -3,7 +3,7 @@ title: Resources
 permalink: /resources/
 ---
 <h1>Resources</h1>
-<p class="lede">Topic areas the seminar covers, with open courses, key papers, and blog posts for each. Speakers are welcome to build on these; please credit the original authors, and ask a course's staff before reusing its slides.</p>
+<p class="lede">Topic areas the seminar covers, with open courses, key papers, open-model technical reports, and blog posts. Speakers are welcome to build on these; please credit the original authors, and ask a course's staff before reusing its slides.</p>
 
 <nav class="toc">
   {% for g in site.data.resources %}<a href="#{{ g.area | slugify }}">{{ g.area }}</a>{% endfor %}
@@ -13,6 +13,15 @@ permalink: /resources/
 <section class="area" id="{{ g.area | slugify }}">
   <h2>{{ g.area }}</h2>
   {% if g.topics %}<p class="topics">{{ g.topics }}</p>{% endif %}
+  {% if g.reports %}
+  {% assign fams = g.reports | group_by: "family" %}
+  {% for f in fams %}
+  <h3 class="sub">{{ f.name }}</h3>
+  <ul class="resources">
+    {% for r in f.items %}<li><a class="res-name" href="{{ r.url }}">{{ r.name }}</a> <span class="meta">{{ r.by }}</span></li>{% endfor %}
+  </ul>
+  {% endfor %}
+  {% endif %}
   {% assign kinds = "courses,papers,blogs" | split: "," %}
   {% for k in kinds %}
   {% assign list = g[k] %}
