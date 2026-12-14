@@ -5,7 +5,7 @@
   --line: #e6e6e6;
   --bg: #fff;
   --soft: #f6f6f4;
-  --accent: #b31b1b; /* Cornell red */
+  --accent: #b31b1b;
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
