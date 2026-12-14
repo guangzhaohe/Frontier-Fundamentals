@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.title and page.title != site.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
-  <meta name="description" content="{{ page.description | default: site.description }}">
+  <meta name="description" content="{{ site.description | strip }}">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
 <body>
@@ -12,8 +12,8 @@
     <div class="wrap">
       <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
       <nav>
-        <a href="{{ '/schedule/' | relative_url }}">Schedule</a>
-        <a href="{{ '/notices/' | relative_url }}">Notices</a>
+        <a href="{{ '/#talks' | relative_url }}">Talks</a>
+        <a href="{{ '/#present' | relative_url }}">Present</a>
         <a href="{{ site.repo }}">GitHub</a>
       </nav>
     </div>
@@ -22,9 +22,7 @@
     {{ content }}
   </main>
   <footer class="site-footer">
-    <div class="wrap">
-      Hosted by the {{ site.host }}. Materials on <a href="{{ site.repo }}">GitHub</a>.
-    </div>
+    <div class="wrap">{{ site.host }}, Cornell University</div>
   </footer>
 </body>
 </html>

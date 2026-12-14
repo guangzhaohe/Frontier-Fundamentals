@@ -6,7 +6,5 @@ permalink: /notices/
 <ul class="notices">
   {% for post in site.posts %}
   <li><span class="meta">{{ post.date | date: "%b %-d, %Y" }}</span><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
-  {% else %}
-  <li class="meta">No notices yet.</li>
   {% endfor %}
 </ul>

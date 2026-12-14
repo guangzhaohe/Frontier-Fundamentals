@@ -1,11 +1,14 @@
 title: Frontier Fundamentals
-tagline: Deep-dive lectures on how frontier LLMs and VLMs are built, trained, and served, taught from first principles using open models.
-description: Weekly seminar on frontier LLMs and VLMs, hosted by the Cornell Graphics and Vision Group.
+description: >-
+  A weekly seminar on how frontier LLMs and VLMs are designed, trained, and
+  served, and how they are used in vision, graphics, robotics, and code.
 host: Cornell Graphics & Vision Group
 repo: https://github.com/guangzhaohe/Cornell-Frontier-Fundamentals
 
-# If the repo moves to a new org or name, update `repo` above and `baseurl` below.
-# baseurl = "/<repo-name>" for a project site, or "" for an <org>.github.io site.
+# Shown on the home page only when filled in.
+meeting_time: ""     # e.g. Wednesdays, 4:00 to 5:00 pm
+meeting_place: ""    # e.g. Gates Hall 122
+
 url: ""
 baseurl: "/Cornell-Frontier-Fundamentals"
 
@@ -18,12 +21,12 @@ plugins:
   - jekyll-relative-links
 
 exclude:
-  - Gemfile
-  - Gemfile.lock
-  - vendor
   - README.md
   - CONTRIBUTING.md
   - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vendor
 
 defaults:
   - scope: { path: "" }

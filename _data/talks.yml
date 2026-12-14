@@ -1,0 +1,12 @@
+# Talks, oldest first. To add yours, append an entry at the bottom.
+#
+# - date: 2027-01-27             # YYYY-MM-DD
+#   title: "Positional encoding, from sinusoids to RoPE and YaRN"
+#   speaker: "Your Name"
+#   summary: "One or two sentences on what people will learn."
+#   folder: talks/2027-01-27-positional-encoding/   # optional: your notes, slides, code
+#   slides: https://...                             # optional
+#   code: https://...                               # optional
+#   recording: https://...                          # optional
+
+[]

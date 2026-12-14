@@ -1,38 +1,73 @@
 ---
 title: Frontier Fundamentals
 ---
-<h1>{{ site.title }}</h1>
-<p class="tagline">{{ site.tagline }}</p>
+<section class="hero">
+  <h1>{{ site.title }}</h1>
+  <p class="lede">{{ site.description }}</p>
+  <p class="lede">
+    Each week, one member teaches a single topic in depth, such as positional encoding, attention variants, or RL for reasoning,
+    covering how it works and how today's open models use it.
+  </p>
+  {% if site.meeting_time != "" or site.meeting_place != "" %}
+  <p class="when">{% if site.meeting_time != "" %}<strong>{{ site.meeting_time }}</strong>{% endif %}{% if site.meeting_time != "" and site.meeting_place != "" %} · {% endif %}{{ site.meeting_place }}</p>
+  {% endif %}
+</section>
 
-<p>
-  This is a weekly teaching seminar hosted by the {{ site.host }} and open to everyone. It is <strong>not a paper-reading group</strong>.
-  Each session takes one building block of a frontier model, such as positional encoding, GQA/MLA attention, or GRPO,
-  and teaches it in depth: why it exists, how it works, how today's open frontier models actually implement it, and how to code it yourself.
-</p>
-<p>
-  The goal is to get people with a vision, graphics, or robotics background up to speed on how frontier models are really built.
-  We can't see inside closed models, so we learn from what is public: open-weight models, their technical reports and code,
-  and open-source training and inference frameworks.
-</p>
+{% if site.posts.size > 0 %}
+<section id="notices">
+  <h2>Notices</h2>
+  <ul class="notices">
+    {% for post in site.posts limit:5 %}
+    <li><span class="meta">{{ post.date | date: "%b %-d" }}</span><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
 
-{% assign s = site.data.schedule %}
-<p class="meta">{{ s.semester }} · Time: {{ s.time }} · Location: {{ s.location }}</p>
-
-<h2>Latest notices</h2>
-<ul class="notices">
-  {% for post in site.posts limit:3 %}
-  <li><span class="meta">{{ post.date | date: "%b %-d, %Y" }}</span><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+<section id="talks">
+  {% assign talks = site.data.talks | sort: "date" %}
+  {% if talks.size > 0 %}
+  <div id="upcoming-wrap">
+    <h2>Upcoming</h2>
+    <ul class="talks" id="upcoming">
+      {% for t in talks %}{% include talk.html t=t %}{% endfor %}
+    </ul>
+  </div>
+  <div id="past-wrap" hidden>
+    <h2>Past talks</h2>
+    <ul class="talks" id="past"></ul>
+  </div>
   {% else %}
-  <li class="meta">No notices yet.</li>
-  {% endfor %}
-</ul>
+  <h2>Talks</h2>
+  <p class="empty">The first talk will be announced here soon.</p>
+  {% endif %}
+</section>
 
-<h2>Curriculum</h2>
-{% include schedule-table.html %}
+<section id="present">
+  <h2>Present a topic</h2>
+  <p>
+    Anyone can take a slot. Pick a topic you want to teach, whether it's an architecture choice, a training technique,
+    an inference trick, or an application, and
+    <a href="{{ site.repo }}/issues/new?template=present.yml">sign up for a week</a>.
+    Talks are teaching sessions, not paper presentations: explain how and why the technique works,
+    and show what open models actually do.
+  </p>
+</section>
 
-<h2>Teach a session</h2>
-<p>
-  Every session follows the same structure: motivation, first principles, what open models do, hands-on code, and open questions.
-  To claim a topic, open an issue on <a href="{{ site.repo }}">GitHub</a>; see
-  <a href="{{ site.repo }}/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a>.
-</p>
+<script>
+  // Split talks into upcoming and past using today's date, and mark the next one.
+  (function () {
+    var up = document.getElementById("upcoming");
+    if (!up) return;
+    var past = document.getElementById("past");
+    var today = new Date(); today.setHours(0, 0, 0, 0);
+    var items = Array.prototype.slice.call(up.children);
+    items.forEach(function (li) {
+      var d = new Date(li.dataset.date + "T23:59:59");
+      if (d < today) past.insertBefore(li, past.firstChild);
+    });
+    if (past.children.length) document.getElementById("past-wrap").hidden = false;
+    if (!up.children.length) document.getElementById("upcoming-wrap").hidden = true;
+    else up.children[0].classList.add("next");
+  })();
+</script>

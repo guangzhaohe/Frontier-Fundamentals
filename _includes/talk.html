@@ -1,0 +1,19 @@
+<li class="talk" data-date="{{ include.t.date }}">
+  <div class="talk-date">
+    <span class="dow">{{ include.t.date | date: "%a" }}</span>
+    <span class="day">{{ include.t.date | date: "%b %-d" }}</span>
+    <span class="yr">{{ include.t.date | date: "%Y" }}</span>
+  </div>
+  <div class="talk-body">
+    <h3>{% if include.t.folder %}<a href="{{ include.t.folder | relative_url }}">{{ include.t.title }}</a>{% else %}{{ include.t.title }}{% endif %}</h3>
+    <p class="speaker">{{ include.t.speaker }}</p>
+    {% if include.t.summary %}<p class="summary">{{ include.t.summary }}</p>{% endif %}
+    {% if include.t.slides or include.t.code or include.t.recording %}
+    <p class="links">
+      {% if include.t.slides %}<a href="{{ include.t.slides }}">Slides</a>{% endif %}
+      {% if include.t.code %}<a href="{{ include.t.code }}">Code</a>{% endif %}
+      {% if include.t.recording %}<a href="{{ include.t.recording }}">Recording</a>{% endif %}
+    </p>
+    {% endif %}
+  </div>
+</li>
