@@ -1,3 +1,5 @@
+<img src="assets/img/logo.svg" alt="Frontier Fundamentals logo" width="72">
+
 # Frontier Fundamentals
 
 A weekly seminar of the Cornell Graphics & Vision Group, open to everyone. Each week, one person **teaches one topic** about how frontier LLMs and VLMs are designed, trained, and served, and how they are used in vision, graphics, robotics, and code.

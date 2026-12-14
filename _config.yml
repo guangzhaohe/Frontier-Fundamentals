@@ -9,7 +9,7 @@ repo: https://github.com/guangzhaohe/Cornell-Frontier-Fundamentals
 meeting_time: ""     # e.g. Wednesdays, 4:00 to 5:00 pm
 meeting_place: ""    # e.g. Gates Hall 122
 
-url: ""
+url: "https://guangzhaohe.github.io"
 baseurl: "/Cornell-Frontier-Fundamentals"
 
 markdown: kramdown
