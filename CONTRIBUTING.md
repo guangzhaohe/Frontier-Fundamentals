@@ -1,24 +1,36 @@
 # Contributing
 
-## Giving a talk
+## Teaching a session
 
-1. Open an issue that includes the proposed title, a short abstract, and dates that work for you.
-2. When the date is confirmed, add or update your entry in [`_data/schedule.yml`](_data/schedule.yml).
+Sessions are **lectures on one topic**, not paper presentations. A good session:
 
-## Adding a session's materials
+- Teaches the topic from first principles, so someone from vision, graphics, or robotics can follow it.
+- Covers how the technique has evolved up to the current state of the art.
+- Shows **what open frontier models actually do**, with checkable sources (configs, code, technical reports).
+- Includes runnable code that implements the core idea at small scale.
+- Is honest about what is unknown, especially for closed models.
 
-1. Copy the template folder:
+### Steps
+
+1. Open an issue that includes the topic (from [`_data/schedule.yml`](_data/schedule.yml) or a new one), an outline, and dates that work for you.
+2. Create the session folder:
    ```bash
-   cp -r sessions/_template sessions/YYYY-MM-<short-slug>
+   cp -r sessions/_template sessions/<topic-slug>   # e.g. sessions/positional-encoding
    ```
-2. Fill in `README.md` with the abstract, speaker, readings, and links.
-3. Put the slides in `slides/`. PDF is preferred so they display on GitHub and the website. Keep each file under about 50 MB; for anything larger, upload it elsewhere and add a link.
-4. Set `folder:` (and optionally `slides:`, `notes:`, `recording:`) on the session's entry in `_data/schedule.yml`.
-5. Open a pull request.
+3. Write the lecture notes in `README.md` following the template, then add slides to `slides/` (PDF preferred) and code to `code/`.
+4. On the topic's entry in `_data/schedule.yml`, set `date`, `speaker`, and `folder`, and optionally `slides`, `code`, and `recording`.
+5. Open a pull request. Ideally, another organizer reviews it before the session.
+
+### Code guidelines
+
+- Keep it minimal and readable; aim for code people can learn from, not production code.
+- It should run on a laptop or a single GPU, with small models or toy settings.
+- Where possible, check it against a reference implementation (e.g. Hugging Face `transformers`).
+- Pin dependencies in a `requirements.txt` inside the session's `code/` folder.
 
 ## Posting a notice
 
-Add a file `_posts/YYYY-MM-DD-short-title.md` like this:
+Add `_posts/YYYY-MM-DD-short-title.md`:
 
 ```markdown
 ---
@@ -28,10 +40,8 @@ title: Room change for next week
 Body text in Markdown.
 ```
 
-The notice shows up on the website's home page and on its Notices page.
-
 ## Conventions
 
-- Folder names: `YYYY-MM-<slug>`, all lowercase, words separated by hyphens.
-- In the schedule, `track` is one of `foundations`, `training`, `inference`, `multimodal`, `applications`, or `special`.
-- Don't commit large binaries (videos, checkpoints). Link to them instead.
+- Session folders are named after the topic, in lowercase with hyphens, e.g. `sessions/attention-variants`.
+- In the schedule, `module` is one of `intro`, `architecture`, `pretraining`, `posttraining`, `inference`, `multimodal`, or `applications`.
+- Don't commit large binaries (videos, checkpoints, datasets). Link to them instead.

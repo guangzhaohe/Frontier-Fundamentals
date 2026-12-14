@@ -1,71 +1,205 @@
-# Single source of truth for the seminar schedule.
-# The website reads this file directly. Keep entries in chronological order.
+# The curriculum and schedule: the single source of truth. The website reads this file.
+#
+# Each session is a deep dive on ONE topic. Sessions are grouped into modules.
+# Dates get filled in as speakers sign up; the order here is the suggested teaching order.
 #
 # Fields:
-#   date:      YYYY-MM-DD, or "TBD"
-#   title:     talk title
-#   speaker:   name(s)
-#   track:     one of: foundations | training | inference | multimodal | applications | special
-#   folder:    path to the session folder under sessions/ (optional until materials exist)
-#   slides / notes / recording: links (optional; relative paths or URLs)
+#   date:      YYYY-MM-DD, or TBD
+#   title:     topic title
+#   topics:    what the session covers (short)
+#   speaker:   name(s), or TBD
+#   folder:    sessions/<slug>/ (add once the materials exist)
+#   slides / notes / code / recording: links (optional)
 #   status:    planned | confirmed | done
 
 semester: Spring 2027
 time: TBD
 location: TBD
 
+modules:
+  - id: intro
+    name: "Introduction"
+  - id: architecture
+    name: "Module 1: Architecture"
+  - id: pretraining
+    name: "Module 2: Pretraining"
+  - id: posttraining
+    name: "Module 3: Post-training"
+  - id: inference
+    name: "Module 4: Inference"
+  - id: multimodal
+    name: "Module 5: Multimodal (VLMs)"
+  - id: applications
+    name: "Module 6: Applications"
+
 sessions:
-  - date: TBD
-    title: "Kickoff: What makes a model frontier?"
+  # --- Introduction ---
+  - module: intro
+    title: "Kickoff: anatomy of a modern frontier model"
+    topics: "The end-to-end pipeline, and a map of the rest of the seminar"
+    date: TBD
     speaker: TBD
-    track: special
-    folder: sessions/2027-01-kickoff/
+    folder: sessions/kickoff/
     status: planned
 
-  - date: TBD
-    title: "Transformers, scaling laws, and the modern LLM recipe"
+  # --- Architecture ---
+  - module: architecture
+    title: "Tokenization"
+    topics: "BPE, byte-level and SentencePiece tokenizers, vocabulary size trade-offs"
+    date: TBD
     speaker: TBD
-    track: foundations
+    status: planned
+  - module: architecture
+    title: "Positional encoding"
+    topics: "Absolute and learned positions, ALiBi, RoPE, NTK/YaRN context extension, NoPE"
+    date: TBD
+    speaker: TBD
+    status: planned
+  - module: architecture
+    title: "Attention variants"
+    topics: "MHA, MQA, GQA, MLA, sliding-window and hybrid attention, FlashAttention"
+    date: TBD
+    speaker: TBD
+    status: planned
+  - module: architecture
+    title: "The modern Transformer block"
+    topics: "Pre-norm, RMSNorm, QK-norm, SwiGLU, initialization, residual scaling"
+    date: TBD
+    speaker: TBD
+    status: planned
+  - module: architecture
+    title: "Mixture of Experts"
+    topics: "Routing, load balancing, shared experts, fine-grained experts"
+    date: TBD
+    speaker: TBD
     status: planned
 
-  - date: TBD
-    title: "Pretraining at scale: data, tokenization, and distributed training"
+  # --- Pretraining ---
+  - module: pretraining
+    title: "Pretraining data"
+    topics: "Web data pipelines, filtering, deduplication, data mixtures, synthetic data"
+    date: TBD
     speaker: TBD
-    track: training
+    status: planned
+  - module: pretraining
+    title: "Scaling laws"
+    topics: "Kaplan and Chinchilla scaling, compute-optimal vs. inference-optimal training, how labs choose model sizes"
+    date: TBD
+    speaker: TBD
+    status: planned
+  - module: pretraining
+    title: "Optimizers and training dynamics"
+    topics: "AdamW, Muon, learning-rate schedules (cosine, WSD), muP, loss spikes and stability"
+    date: TBD
+    speaker: TBD
+    status: planned
+  - module: pretraining
+    title: "Distributed training"
+    topics: "Data, tensor, pipeline, and expert parallelism; FSDP/ZeRO; mixed precision and FP8"
+    date: TBD
+    speaker: TBD
+    status: planned
+  - module: pretraining
+    title: "Long-context training"
+    topics: "Context-extension stages, data for long context, evaluating long context"
+    date: TBD
+    speaker: TBD
     status: planned
 
-  - date: TBD
-    title: "Post-training: SFT, RLHF, and RL from verifiable rewards"
+  # --- Post-training ---
+  - module: posttraining
+    title: "Supervised fine-tuning"
+    topics: "Chat templates, instruction data, loss masking, packing"
+    date: TBD
     speaker: TBD
-    track: training
+    status: planned
+  - module: posttraining
+    title: "Preference optimization"
+    topics: "Reward models, RLHF with PPO, DPO and its variants"
+    date: TBD
+    speaker: TBD
+    status: planned
+  - module: posttraining
+    title: "RL for reasoning"
+    topics: "RL from verifiable rewards, GRPO and its variants, long chain-of-thought, reward hacking"
+    date: TBD
+    speaker: TBD
+    status: planned
+  - module: posttraining
+    title: "Distillation"
+    topics: "Logit and sequence distillation, distilling reasoning into small models"
+    date: TBD
+    speaker: TBD
+    status: planned
+  - module: posttraining
+    title: "Tool use and agents"
+    topics: "Function calling, agent loops, training for agentic tasks"
+    date: TBD
+    speaker: TBD
     status: planned
 
-  - date: TBD
-    title: "Inference: KV caches, batching, quantization, and speculative decoding"
+  # --- Inference ---
+  - module: inference
+    title: "KV caching and serving"
+    topics: "KV cache, PagedAttention, continuous batching, prefix caching, vLLM and SGLang internals"
+    date: TBD
     speaker: TBD
-    track: inference
+    status: planned
+  - module: inference
+    title: "Quantization"
+    topics: "INT8/INT4/FP8 weights and activations, GPTQ, AWQ, quantization-aware training"
+    date: TBD
+    speaker: TBD
+    status: planned
+  - module: inference
+    title: "Speculative and parallel decoding"
+    topics: "Draft models, Medusa/EAGLE, multi-token prediction"
+    date: TBD
+    speaker: TBD
+    status: planned
+  - module: inference
+    title: "Test-time compute"
+    topics: "Sampling strategies, best-of-N, verifiers, reasoning budgets"
+    date: TBD
+    speaker: TBD
     status: planned
 
-  - date: TBD
-    title: "Vision-language models: architectures and training"
+  # --- Multimodal ---
+  - module: multimodal
+    title: "Vision encoders"
+    topics: "ViT, CLIP and SigLIP, resolution handling, native-resolution encoders"
+    date: TBD
     speaker: TBD
-    track: multimodal
+    status: planned
+  - module: multimodal
+    title: "VLM architecture and training"
+    topics: "Adapter-style vs. native multimodal, visual tokens, VLM training stages and data"
+    date: TBD
+    speaker: TBD
+    status: planned
+  - module: multimodal
+    title: "Video and any-to-any models"
+    topics: "Video tokenization, temporal modeling, unified understanding and generation"
+    date: TBD
+    speaker: TBD
     status: planned
 
-  - date: TBD
-    title: "Foundation models for vision and graphics"
+  # --- Applications ---
+  - module: applications
+    title: "Foundation models for vision and 3D"
+    topics: "Using LLMs/VLMs for perception, 3D, and graphics tasks"
+    date: TBD
     speaker: TBD
-    track: applications
     status: planned
-
-  - date: TBD
+  - module: applications
     title: "Foundation models for robotics"
+    topics: "Vision-language-action models, action tokenization, robot data"
+    date: TBD
     speaker: TBD
-    track: applications
     status: planned
-
-  - date: TBD
-    title: "Agents and LLMs for code"
+  - module: applications
+    title: "LLMs for code"
+    topics: "Code data, execution-based RL, coding agents and their evaluation"
+    date: TBD
     speaker: TBD
-    track: applications
     status: planned

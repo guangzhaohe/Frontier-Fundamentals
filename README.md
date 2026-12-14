@@ -1,38 +1,59 @@
 # Frontier Fundamentals
 
-A weekly seminar on **designing, training, and serving frontier LLMs and VLMs**, and how they are used in **vision, graphics, robotics, and code**.
+**Deep-dive lectures on how frontier LLMs and VLMs are built, trained, and served, taught from first principles using open models.**
 
-The seminar is hosted by the Cornell Graphics & Vision Group and open to the wider Cornell CIS community and beyond. This repo holds all the seminar materials (schedule, slides, notes, readings, and notices) and also serves as the source for the seminar website.
+This is a weekly teaching seminar hosted by the Cornell Graphics & Vision Group. It is open to the wider Cornell CIS community, and the materials are public for anyone.
 
 **Website:** https://guangzhaohe.github.io/Cornell-Frontier-Fundamentals/
 
-## What's covered
+## What this is (and isn't)
 
-| Track | Topics |
+This is **not a paper-reading group**. Each session takes **one building block** of a frontier model and teaches it in depth, for example:
+
+> *Positional encoding*: why Transformers need it; sinusoidal, learned, and ALiBi positions; RoPE derived from scratch; how NTK scaling and YaRN extend the context window; what current open models set `rope_theta` to and why; and a RoPE implementation you check against `transformers`.
+
+The goal is to bring people from vision, graphics, robotics, and other areas up to speed on how frontier models are actually trained and deployed, including the newest techniques.
+
+**Our sources are public.** We can't see inside closed models, so we learn from open-weight models (their configs, code, and technical reports) and from open-source training and inference frameworks. Every session separates what is *known* from what is *inferred*.
+
+## Curriculum
+
+| Module | Example topics |
 | --- | --- |
-| Foundations | Transformers, scaling laws, architecture choices (MoE, long context, attention variants) |
-| Training | Data, tokenization, distributed pretraining, SFT, RLHF/RLVR, evaluation |
-| Inference | KV caching, batching, quantization, speculative decoding, serving systems |
-| Multimodal | Vision-language models, vision encoders, generative models |
-| Applications | Vision, graphics, robotics, coding agents |
+| 1. Architecture | Tokenization, positional encoding, attention variants (GQA/MLA), the modern Transformer block, MoE |
+| 2. Pretraining | Data pipelines, scaling laws, optimizers and stability, distributed training, long context |
+| 3. Post-training | SFT, preference optimization, RL for reasoning, distillation, tool use and agents |
+| 4. Inference | KV caching and serving, quantization, speculative decoding, test-time compute |
+| 5. Multimodal | Vision encoders, VLM architecture and training, video and any-to-any models |
+| 6. Applications | Vision and 3D, robotics (VLAs), code |
 
-See the [schedule](https://guangzhaohe.github.io/Cornell-Frontier-Fundamentals/schedule/) for the full plan.
+The full list of topics and dates is in [`_data/schedule.yml`](_data/schedule.yml) and on the [website](https://guangzhaohe.github.io/Cornell-Frontier-Fundamentals/schedule/).
+
+## Session format
+
+Every session follows the [template](sessions/_template/README.md):
+
+1. **Motivation**: what problem it solves
+2. **First principles**: the derivation and the intuition
+3. **What frontier open models do**: concrete choices, each with a cited source
+4. **Hands-on**: a minimal implementation you can run, plus exercises
+5. **Trade-offs and open questions**
 
 ## Repo layout
 
 ```
-_data/schedule.yml      The schedule (single source of truth; the website reads it)
-_posts/                 Notices and announcements, one Markdown file each
+_data/schedule.yml      Curriculum and schedule (single source of truth; the website reads it)
+_posts/                 Notices and announcements
 sessions/
   _template/            Copy this to start a new session
-  YYYY-MM-<slug>/       One folder per session: README, slides/, extra materials
+  <topic-slug>/         One folder per topic: README (lecture notes), slides/, code/
 index.html, schedule.html, notices.html, _layouts/, _includes/, assets/
                         Website (Jekyll, built by GitHub Pages)
 ```
 
-## Contributing
+## Teaching a session
 
-To give a talk, suggest a topic, or fix something, see [CONTRIBUTING.md](CONTRIBUTING.md).
+Claim a topic by opening an issue. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Local preview
 
