@@ -296,12 +296,12 @@
     by: Hugging Face
     url: https://github.com/huggingface/evaluation-guidebook
 - area: Multimodality
-  topics: Vision encoders, VLM architectures and training recipes, multimodal data, video, unified understanding and generation
+  topics: Vision encoders, VLM architectures, training recipes and data, video, unified understanding and generation
   courses:
   - name: 'Georgia Tech CS 8803: Vision-Language Models'
     by: Zsolt Kira
     url: https://faculty.cc.gatech.edu/~zk15/teaching/AY2026_cs8803vlm_fall/index.html
-    note: Vision encoders, alignment, unified understanding and generation, and vision-language-action models.
+    note: Vision encoders, vision-language alignment, VLM architectures, and unified understanding and generation.
   - name: Cornell CS 6674
     by: Cornell University
     url: https://classes.cornell.edu/browse/roster/SP26/class/CS/6674
@@ -319,6 +319,18 @@
   - name: Visual Instruction Tuning (LLaVA)
     by: Liu et al., 2023
     url: https://arxiv.org/abs/2304.08485
+  - name: What Matters When Building Vision-Language Models? (Idefics2)
+    by: Laurençon et al., 2024
+    url: https://arxiv.org/abs/2405.02246
+  - name: 'Cambrian-1: A Fully Open, Vision-Centric Exploration of Multimodal LLMs'
+    by: Tong et al., 2024
+    url: https://arxiv.org/abs/2406.16860
+  - name: 'Molmo and PixMo: Open Weights and Open Data for State-of-the-Art Vision-Language Models'
+    by: Deitke et al., 2024
+    url: https://arxiv.org/abs/2409.17146
+  - name: Qwen2.5-VL Technical Report
+    by: Bai et al., 2025
+    url: https://arxiv.org/abs/2502.13923
   blogs:
   - name: Vision Language Models Explained
     by: Hugging Face
@@ -326,15 +338,21 @@
   - name: Vision Language Models (Better, Faster, Stronger)
     by: Hugging Face
     url: https://huggingface.co/blog/vlms-2025
-- area: Robotics
-  topics: Vision-language-action models, action representations, robot data
+- area: VLMs for robotics
+  topics: 'Training VLMs for spatial and embodied reasoning: spatial data generation, pointing and affordances, physical common sense, and reasoning with RL'
   papers:
-  - name: 'RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control'
-    by: Brohan et al., 2023
-    url: https://arxiv.org/abs/2307.15818
-  - name: 'OpenVLA: An Open-Source Vision-Language-Action Model'
-    by: Kim et al., 2024
-    url: https://arxiv.org/abs/2406.09246
-  - name: 'π0: A Vision-Language-Action Flow Model for General Robot Control'
-    by: Black et al., 2024
-    url: https://arxiv.org/abs/2410.24164
+  - name: 'SpatialVLM: Endowing Vision-Language Models with Spatial Reasoning Capabilities'
+    by: Chen et al., 2024
+    url: https://arxiv.org/abs/2401.12168
+  - name: 'RoboPoint: A Vision-Language Model for Spatial Affordance Prediction for Robotics'
+    by: Yuan et al., 2024
+    url: https://arxiv.org/abs/2406.10721
+  - name: 'RoboBrain: A Unified Brain Model for Robotic Manipulation from Abstract to Concrete'
+    by: Ji et al., 2025
+    url: https://arxiv.org/abs/2502.21257
+  - name: 'Cosmos-Reason1: From Physical Common Sense To Embodied Reasoning'
+    by: NVIDIA, 2025
+    url: https://arxiv.org/abs/2503.15558
+  - name: Gemini Robotics 1.5 (see its embodied-reasoning model, Gemini Robotics-ER)
+    by: Gemini Robotics Team, 2025
+    url: https://arxiv.org/abs/2510.03342
