@@ -7,3 +7,6 @@ vendor/
 Gemfile.lock
 .DS_Store
 *.swp
+
+# Local drafts
+tmp/

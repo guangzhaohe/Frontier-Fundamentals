@@ -29,6 +29,7 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - vendor
+  - tmp
 
 defaults:
   - scope: { path: "" }
