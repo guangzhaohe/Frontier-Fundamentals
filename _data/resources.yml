@@ -44,13 +44,32 @@
       url: https://courses.cs.washington.edu/courses/cse599j1/25au/schedule
       note: "RLHF, RL with verifiable rewards for reasoning, and multi-agent RL for LLMs."
 
-- area: Agents
+- area: Agents and coding
   items:
+    - name: "Stanford CS329Z: Engineering AI Agents"
+      by: "Diyi Yang, Michael Ryan, John Yang"
+      url: https://cs329z.stanford.edu/
+      note: "From LLM pipelines to autonomous agents, including how coding agents work and benchmarks such as SWE-bench."
+    - name: "Berkeley CS294/194-280: Advanced LLM Agents"
+      by: "Dawn Song"
+      url: https://rdi.berkeley.edu/adv-llm-agents/sp25
+      note: "Reasoning, planning, and agents for code generation, software engineering, and verification."
     - name: "Berkeley Agentic AI"
       by: "Dawn Song"
       url: https://rdi.berkeley.edu/agentic-ai/f25
       note: "Lecture series on LLM agents, the latest in a series that started in 2024."
       extra: { label: "Fall 2024 edition", url: "https://rdi.berkeley.edu/llm-agents/f24" }
+
+- area: Agentic RL
+  items:
+    - name: "Multi-Turn RL for LLMs (KDD 2026 tutorial)"
+      by: "KDD 2026"
+      url: https://kdd2026-mtrl-tutorial.github.io/
+      note: "Hands-on tutorial on training agents with multi-turn RL: environment and reward design, GRPO-style training, and credit assignment."
+    - name: "Reinforcement Learning for Agents (Stanford CS 329T lecture)"
+      by: "Stanford, October 2025"
+      url: "https://web.stanford.edu/class/cs329t/slides/Lecture%208%20-%20[10_23_2025]%20Reinforcement%20Learning%20%20for%20Agents.pdf"
+      note: "Lecture slides on what makes a good RL environment for agents, with a computer-use example."
 
 - area: Multimodality
   items:
