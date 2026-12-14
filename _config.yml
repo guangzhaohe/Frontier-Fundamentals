@@ -5,14 +5,14 @@ description: >-
 organizer: Guangzhao He
 organizer_url: https://www.guangzhaohe.com
 contact: gh466@cornell.edu
-repo: https://github.com/guangzhaohe/Cornell-Frontier-Fundamentals
+repo: https://github.com/guangzhaohe/Frontier-Fundamentals
 
 # Shown on the home page only when filled in.
 meeting_time: "Saturdays"       # add the time once fixed, e.g. "Saturdays, 2:00 to 3:30 pm"
 meeting_place: ""    # e.g. Gates Hall 122
 
 url: "https://guangzhaohe.github.io"
-baseurl: "/Cornell-Frontier-Fundamentals"
+baseurl: "/Frontier-Fundamentals"
 
 markdown: kramdown
 permalink: /notices/:year/:month/:day/:title/

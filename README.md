@@ -4,7 +4,7 @@
 
 A weekly seminar hosted by [Guangzhao He](https://www.guangzhaohe.com) and open to everyone. Each week, one person **teaches one topic** about how frontier LLMs and VLMs are designed, trained, and served, and how they are used in vision, graphics, robotics, and code.
 
-**Website: [guangzhaohe.github.io/Cornell-Frontier-Fundamentals](https://guangzhaohe.github.io/Cornell-Frontier-Fundamentals/)**
+**Website: [guangzhaohe.github.io/Frontier-Fundamentals](https://guangzhaohe.github.io/Frontier-Fundamentals/)**
 
 ## Present a topic
 
