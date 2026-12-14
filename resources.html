@@ -3,17 +3,30 @@ title: Resources
 permalink: /resources/
 ---
 <h1>Resources</h1>
-<p class="lede">Open courses and guides from other universities and labs that cover the same ground. Speakers are welcome to build on them; please credit the original course, and ask its staff before reusing slides.</p>
+<p class="lede">Topic areas the seminar covers, with open courses, key papers, and blog posts for each. Speakers are welcome to build on these; please credit the original authors, and ask a course's staff before reusing its slides.</p>
 
-{% for group in site.data.resources %}
-<h2>{{ group.area }}</h2>
-<ul class="resources">
-  {% for r in group.items %}
-  <li>
-    <a class="res-name" href="{{ r.url }}">{{ r.name }}</a>
-    <span class="meta">{{ r.by }}</span>
-    <p>{{ r.note }}{% if r.extra %} <a href="{{ r.extra.url }}">{{ r.extra.label }}</a>{% endif %}</p>
-  </li>
+<nav class="toc">
+  {% for g in site.data.resources %}<a href="#{{ g.area | slugify }}">{{ g.area }}</a>{% endfor %}
+</nav>
+
+{% for g in site.data.resources %}
+<section class="area" id="{{ g.area | slugify }}">
+  <h2>{{ g.area }}</h2>
+  {% if g.topics %}<p class="topics">{{ g.topics }}</p>{% endif %}
+  {% assign kinds = "courses,papers,blogs" | split: "," %}
+  {% for k in kinds %}
+  {% assign list = g[k] %}
+  {% if list and list.size > 0 %}
+  <h3 class="sub">{% if k == "courses" %}Courses and guides{% elsif k == "papers" %}Key papers{% else %}Blogs and code{% endif %}</h3>
+  <ul class="resources">
+    {% for r in list %}
+    <li>
+      <a class="res-name" href="{{ r.url }}">{{ r.name }}</a> <span class="meta">{{ r.by }}</span>
+      {% if r.note %}<p>{{ r.note }}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+  {% endif %}
   {% endfor %}
-</ul>
+</section>
 {% endfor %}
