@@ -1,0 +1,9 @@
+---
+title: Schedule
+permalink: /schedule/
+---
+{% assign s = site.data.schedule %}
+<h1>Schedule</h1>
+<p class="meta">{{ s.semester }} · Time: {{ s.time }} · Location: {{ s.location }}</p>
+<p>Click a session title to open its slides, notes, and readings.</p>
+{% include schedule-table.html %}

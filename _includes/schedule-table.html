@@ -1,0 +1,21 @@
+{% assign s = site.data.schedule %}
+<table>
+  <thead><tr><th>Date</th><th>Session</th><th>Speaker</th><th>Materials</th></tr></thead>
+  <tbody>
+  {% for x in s.sessions %}
+    <tr>
+      <td class="date">{{ x.date }}</td>
+      <td>
+        {% if x.folder %}<a href="{{ x.folder | relative_url }}">{{ x.title }}</a>{% else %}{{ x.title }}{% endif %}
+        <br><span class="tag">{{ x.track }}</span>
+      </td>
+      <td>{{ x.speaker }}</td>
+      <td class="links">
+        {% if x.slides %}<a href="{{ x.slides }}">Slides</a>{% endif %}
+        {% if x.notes %}<a href="{{ x.notes }}">Notes</a>{% endif %}
+        {% if x.recording %}<a href="{{ x.recording }}">Recording</a>{% endif %}
+      </td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>

@@ -1,0 +1,33 @@
+---
+title: Frontier Fundamentals
+---
+<h1>{{ site.title }}</h1>
+<p class="tagline">{{ site.tagline }}</p>
+
+<p>
+  This is a weekly seminar hosted by the {{ site.host }} and open to everyone.
+  Each session covers one part of how frontier models are built and used: architecture, pretraining, post-training,
+  inference, and multimodal models, plus their use in vision, graphics, robotics, and code.
+  All slides, notes, and readings are posted here and on <a href="{{ site.repo }}">GitHub</a>.
+</p>
+
+{% assign s = site.data.schedule %}
+<p class="meta">{{ s.semester }} · Time: {{ s.time }} · Location: {{ s.location }}</p>
+
+<h2>Latest notices</h2>
+<ul class="notices">
+  {% for post in site.posts limit:3 %}
+  <li><span class="meta">{{ post.date | date: "%b %-d, %Y" }}</span><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+  {% else %}
+  <li class="meta">No notices yet.</li>
+  {% endfor %}
+</ul>
+
+<h2>Schedule</h2>
+{% include schedule-table.html %}
+
+<h2>Get involved</h2>
+<p>
+  Want to give a talk, suggest a topic, or fix something? Open an issue or pull request on
+  <a href="{{ site.repo }}">GitHub</a>. See <a href="{{ site.repo }}/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a> for how to add a session.
+</p>

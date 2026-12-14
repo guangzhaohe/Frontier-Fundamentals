@@ -1,0 +1,71 @@
+# Single source of truth for the seminar schedule.
+# The website reads this file directly. Keep entries in chronological order.
+#
+# Fields:
+#   date:      YYYY-MM-DD, or "TBD"
+#   title:     talk title
+#   speaker:   name(s)
+#   track:     one of: foundations | training | inference | multimodal | applications | special
+#   folder:    path to the session folder under sessions/ (optional until materials exist)
+#   slides / notes / recording: links (optional; relative paths or URLs)
+#   status:    planned | confirmed | done
+
+semester: Spring 2027
+time: TBD
+location: TBD
+
+sessions:
+  - date: TBD
+    title: "Kickoff: What makes a model frontier?"
+    speaker: TBD
+    track: special
+    folder: sessions/2027-01-kickoff/
+    status: planned
+
+  - date: TBD
+    title: "Transformers, scaling laws, and the modern LLM recipe"
+    speaker: TBD
+    track: foundations
+    status: planned
+
+  - date: TBD
+    title: "Pretraining at scale: data, tokenization, and distributed training"
+    speaker: TBD
+    track: training
+    status: planned
+
+  - date: TBD
+    title: "Post-training: SFT, RLHF, and RL from verifiable rewards"
+    speaker: TBD
+    track: training
+    status: planned
+
+  - date: TBD
+    title: "Inference: KV caches, batching, quantization, and speculative decoding"
+    speaker: TBD
+    track: inference
+    status: planned
+
+  - date: TBD
+    title: "Vision-language models: architectures and training"
+    speaker: TBD
+    track: multimodal
+    status: planned
+
+  - date: TBD
+    title: "Foundation models for vision and graphics"
+    speaker: TBD
+    track: applications
+    status: planned
+
+  - date: TBD
+    title: "Foundation models for robotics"
+    speaker: TBD
+    track: applications
+    status: planned
+
+  - date: TBD
+    title: "Agents and LLMs for code"
+    speaker: TBD
+    track: applications
+    status: planned
