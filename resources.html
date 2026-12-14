@@ -1,0 +1,19 @@
+---
+title: Resources
+permalink: /resources/
+---
+<h1>Resources</h1>
+<p class="lede">Open courses and guides from other universities and labs that cover the same ground. Speakers are welcome to build on them; please credit the original course, and ask its staff before reusing slides.</p>
+
+{% for group in site.data.resources %}
+<h2>{{ group.area }}</h2>
+<ul class="resources">
+  {% for r in group.items %}
+  <li>
+    <a class="res-name" href="{{ r.url }}">{{ r.name }}</a>
+    <span class="meta">{{ r.by }}</span>
+    <p>{{ r.note }}{% if r.extra %} <a href="{{ r.extra.url }}">{{ r.extra.label }}</a>{% endif %}</p>
+  </li>
+  {% endfor %}
+</ul>
+{% endfor %}

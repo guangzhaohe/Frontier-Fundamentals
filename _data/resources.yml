@@ -1,0 +1,64 @@
+# Open course materials and guides, grouped by area. Add new entries to the relevant group.
+- area: Full pipeline
+  items:
+    - name: "Stanford CS336: Language Modeling from Scratch"
+      by: "Percy Liang, Tatsunori Hashimoto"
+      url: https://cs336.stanford.edu/
+      note: "Builds a language model end to end: tokenizer, architecture, optimizer, systems, scaling, data, and alignment."
+      extra: { label: "Assignments on GitHub", url: "https://github.com/stanford-cs336" }
+    - name: "Stanford CS25: Transformers United"
+      by: "Stanford"
+      url: https://web.stanford.edu/class/cs25/
+      note: "Recorded guest lectures on Transformers and their applications."
+
+- area: Systems and hardware
+  items:
+    - name: "How to Scale Your Model"
+      by: "Google DeepMind"
+      url: https://jax-ml.github.io/scaling-book/
+      note: "Free online book on rooflines, sharding, and parallelizing LLM training and inference."
+    - name: "The Ultra-Scale Playbook"
+      by: "Hugging Face"
+      url: https://huggingface.co/spaces/nanotron/ultrascale-playbook
+      note: "Guide to training LLMs on GPU clusters: data, tensor, pipeline, and context parallelism, and ZeRO."
+    - name: "CMU 15-779: Advanced Topics in ML Systems (LLM Edition)"
+      by: "Zhihao Jia"
+      url: https://www.cs.cmu.edu/~zhihaoj2/15-779/
+      note: "GPU programming, ML compilers, distributed training, and LLM serving. Slides are public."
+    - name: "CMU 11-868: Large Language Model Systems"
+      by: "Carnegie Mellon University"
+      url: https://llmsystem.github.io/llmsystem2026spring
+      note: "Distributed training, quantization, MoE, compilers, and serving systems."
+
+- area: Inference and efficiency
+  items:
+    - name: "MIT 6.5940: Efficient AI"
+      by: "Song Han"
+      url: https://hanlab.mit.edu/courses/2026-fall-65940
+      note: "Quantization, pruning, efficient training, and deploying LLMs efficiently."
+
+- area: Post-training and RL
+  items:
+    - name: "UW CSE 599: RL post-training of LLMs (Fall 2025)"
+      by: "University of Washington"
+      url: https://courses.cs.washington.edu/courses/cse599j1/25au/schedule
+      note: "RLHF, RL with verifiable rewards for reasoning, and multi-agent RL for LLMs."
+
+- area: Agents
+  items:
+    - name: "Berkeley Agentic AI"
+      by: "Dawn Song"
+      url: https://rdi.berkeley.edu/agentic-ai/f25
+      note: "Lecture series on LLM agents, the latest in a series that started in 2024."
+      extra: { label: "Fall 2024 edition", url: "https://rdi.berkeley.edu/llm-agents/f24" }
+
+- area: Multimodality
+  items:
+    - name: "Georgia Tech CS 8803: Vision-Language Models"
+      by: "Zsolt Kira"
+      url: https://faculty.cc.gatech.edu/~zk15/teaching/AY2026_cs8803vlm_fall/index.html
+      note: "Vision encoders, vision-language alignment, unified understanding and generation, and vision-language-action models."
+    - name: "Cornell CS 6674"
+      by: "Cornell University"
+      url: https://classes.cornell.edu/browse/roster/SP26/class/CS/6674
+      note: "Multimodal computer vision combining images with language and 3D geometry."
